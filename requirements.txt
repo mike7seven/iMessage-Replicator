@@ -1,0 +1,28 @@
+# iMessage Safe Replication & Search System
+# Requirements File
+
+# This project uses ONLY Python standard library modules.
+# No external dependencies are required!
+
+# Python version requirement:
+# Python >= 3.7
+
+# Standard library modules used:
+# - sqlite3 (database access)
+# - json (JSON processing)
+# - pathlib (path handling)
+# - datetime (timestamp conversion)
+# - shutil (file operations)
+# - argparse (CLI argument parsing)
+# - os, sys (system operations)
+# - collections (data structures)
+
+# To verify your Python version:
+# python3 --version
+
+# To run the scripts, you only need Python 3.7 or later.
+# All required modules are part of the Python standard library.
+
+# Optional: For development and testing
+# pylint>=2.0.0  # Code linting (optional)
+# black>=22.0.0  # Code formatting (optional)

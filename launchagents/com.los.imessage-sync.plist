@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Service Label -->
+    <key>Label</key>
+    <string>com.los.imessage-sync</string>
+
+    <!-- Program to Run -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/usr/bin/python3</string>
+        <string>/Users/YOUR_USERNAME/iMessage-Replicator/scripts/safe_message_replicator.py</string>
+    </array>
+
+    <!-- Working Directory -->
+    <key>WorkingDirectory</key>
+    <string>/Users/YOUR_USERNAME/iMessage-Replicator</string>
+
+    <!-- Run at Load (startup) -->
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Schedule: Run every hour -->
+    <key>StartInterval</key>
+    <integer>3600</integer>
+
+    <!-- Logging -->
+    <key>StandardOutPath</key>
+    <string>/tmp/imessage-sync.log</string>
+
+    <key>StandardErrorPath</key>
+    <string>/tmp/imessage-sync.error.log</string>
+
+    <!-- Keep Alive (restart if crashes) -->
+    <key>KeepAlive</key>
+    <false/>
+
+    <!-- Process Type -->
+    <key>ProcessType</key>
+    <string>Background</string>
+
+    <!-- Nice Value (lower priority) -->
+    <key>Nice</key>
+    <integer>5</integer>
+
+    <!-- Environment Variables -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,59 @@
+# iMessage Replication System - Git Ignore
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Replica databases and data (DO NOT COMMIT!)
+# These contain personal messages
+*.db
+*.db-shm
+*.db-wal
+
+# Exported messages (personal data)
+Messages/sync/
+*.md
+!Messages/README.md
+!README.md
+!QUICKSTART.md
+!.claude/**/*.md
+
+# Sync state and catalogs (contain personal metadata)
+sync_state.json
+attachments_catalog.json
+
+# Logs
+*.log
+/tmp/
+
+# LaunchAgent (installed to ~/Library, not committed)
+# Keep the template
+!launchagents/com.los.imessage-sync.plist
+
+# Environment
+.env
+.venv
+env/
+venv/
+
+# Test data
+test_data/
+*.test.db
